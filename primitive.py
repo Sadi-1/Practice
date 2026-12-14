@@ -33,3 +33,20 @@ print(f"the upper of course is (5): {result}")
 print(course)
 
 print("============ boolean  ===================")
+# functions: type() bool() int() str() float()
+
+y = input("Enter a number: ")
+print(f"the type of y is: {type(y)}")
+
+result = y.isnumeric()
+print(f"the result of y.isnumeric() is: {result}")
+
+# TRUE, FALSE, value
+# truth > true 100, -100, "MIt"
+# false > false 0, "", none
+
+test_falsy = "" or False or None or 0
+print(f"the type of tes_false is: {type(test_falsy)}")
+
+test_truthy = "MIT" and 100 and -100 and True
+print(f"the type of test_truthy is: {type(test_truthy)}")
